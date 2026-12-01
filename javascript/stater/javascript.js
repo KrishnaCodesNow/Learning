@@ -31,7 +31,6 @@ console.log(typeof e);
 console.log(Number.MAX_SAFE_INTEGER);
 
 
-*/
 
 
  //arihematic operator
@@ -59,3 +58,9 @@ console.log(typeof convertedyear); // number
 console.log(convertedyear);
 
 console.log(`krishna`);
+
+*/
+
+
+let a = ("id");
+console.log(typeof a); 
